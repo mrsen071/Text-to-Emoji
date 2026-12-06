@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  background: #0d0d0d url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><path d="M32 0v32H0" stroke="%231a1a1a" stroke-width="1"/></svg>') top left;
+  min-height: 100vh;
+  color: #eee;
+  font-family: 'Georgia', serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: rgba(20, 20, 20, 0.9);
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 1rem;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  color: #aaa;
+  margin: 0 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid transparent;
+}
+
+.tabs button.active {
+  color: #fff;
+  border-bottom-color: #ff4b5c;
+}
+
+textarea, input {
+  width: 100%;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 5px;
+  color: #eee;
+  font-family: monospace;
+  font-size: 1rem;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+button#action-btn {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  background: #ff4b5c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+button#action-btn:hover {
+  background: #ff2a3b;
+}
+
+.output {
+  background: #191919;
+  border: 1px solid #333;
+  padding: 1rem;
+  border-radius: 5px;
+  min-height: 60px;
+  word-break: break-word;
+}
+
+.copy-btn {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background: #333;
+  border: none;
+  border-radius: 5px;
+  color: #eee;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.copy-btn:hover {
+  background: #444;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: #ff4b5c;
+  text-decoration: none;
+}

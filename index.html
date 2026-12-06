@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>txtmoji Clone - Manoranjan Sen</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="heading">Text → Emojis</h1>
+    <div class="tabs">
+      <button id="encrypt-tab" class="active">Encrypt Text</button>
+      <button id="decrypt-tab">Decrypt Emojis</button>
+    </div>
+
+    <textarea id="input" placeholder="Type your message here..."></textarea>
+
+    <label for="password">Enter Password</label>
+    <input type="password" id="password" placeholder="E.g. 1234" />
+
+    <button id="action-btn">Encrypt Text</button>
+    <div id="output" class="output"></div>
+    <button class="copy-btn" id="copy-btn" style="display:none;">📋 Copy Output</button>
+
+    <footer>
+      Created with ❤️ by <strong>Manoranjan Sen</strong>
+    </footer>
+  </div>
+  <script src="/script.js" ></script>
+</body>
+</html>
